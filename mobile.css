@@ -1,0 +1,71 @@
+/* Phone layout for the Sandhyā test installation. */
+:root{--acc:#ac461b;--soft:#635972;--bg:#faf6ef;--ink:#241f39;--line:#e5dcd0}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--acc:#b24821;--soft:#c1bad1;--bg:#141326;--ink:#f9f3ea;--line:#423b5d}}
+body{font-size:17px}
+main{padding:12px 14px calc(100px + env(safe-area-inset-bottom))}
+button,select,input,.hdr select,.done button,.done .lnk,.btnlink,button.dateLink,.histDay header button,label.ck{min-height:48px}
+button,select,input{font-size:16px}
+button:active{transform:translateY(1px)}
+.hdr{align-items:center}
+.hdr h1{font-size:clamp(23px,7vw,32px);margin:5px 0 0;overflow-wrap:anywhere}
+.hdr select{font-size:15px;margin:0;max-width:30%;border-radius:14px}
+.env{font:700 10px/1.5 Inter,system-ui,sans-serif;letter-spacing:1px;vertical-align:middle;border:1px solid var(--line);border-radius:5px;padding:3px 5px;color:var(--soft);margin-right:auto}
+#tools{display:flex;align-items:center;gap:12px;margin:0 0 6px}
+#tools button{display:flex;align-items:center;gap:6px;padding:0;border:none;color:var(--soft);background:none}
+#tools svg{width:18px;flex:none}
+#locationToggle{flex:1;text-align:left}
+#where{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.loc .row>div{width:100%}
+.man{grid-template-columns:1fr 1fr}
+.man input:last-child{grid-column:1/-1}
+.date{display:grid;grid-template-columns:48px 1fr 48px auto;gap:6px;margin-bottom:12px}
+.date input{width:100%;appearance:none;min-width:0;padding:0 4px;text-align:center;font-weight:600;background:none;border:none}
+.date button{padding:0 10px}
+.date #prev,.date #next{font-size:26px}
+@media(max-width:355px){.date{grid-template-columns:48px 1fr 48px}.date #today{grid-column:1/-1}.date #today:disabled{display:none}}
+#overview{position:relative;isolation:isolate;overflow:hidden;color:white;background:linear-gradient(115deg,#211c44,#593452 75%,#b76042);border-radius:20px;padding:16px 18px;margin-bottom:5px}
+#overview:after{content:'';position:absolute;width:94px;height:94px;border-radius:50%;background:linear-gradient(#ffdb8c,#f09a52 60%,transparent 61%);bottom:-10px;right:15px;box-shadow:0 0 0 12px #ffd68b19,0 0 0 26px #ffd68b12,0 0 0 41px #ffd68b0b;z-index:-1}
+#overview:before{content:'';position:absolute;bottom:27px;right:0;height:1px;width:124px;background:#ffd888;z-index:-1}
+#state{color:#ffdc9b;letter-spacing:1.3px;text-transform:uppercase;font-size:12px;font-weight:700}
+#current{font-size:22px;line-height:1.25;margin:6px 0;max-width:73%;overflow-wrap:anywhere}
+#period{font-size:15px;color:#fff1dc;max-width:68%}
+#period:empty{display:none}
+#filters{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:5px;color:var(--soft);font-size:15px}
+#filters input{accent-color:var(--acc);margin:0}
+#filters label{gap:6px}
+#cards .sd:first-child{order:4}
+#cards .sd.active{border-color:#d78242}
+.sd>header{padding:14px;gap:3px 10px}
+.k{font-size:16px;padding:9px 14px 9px 30px}
+.sd .t{font-size:18px}
+.sd h2{font-size:18px}
+.sd header p{font-size:15px}
+.done{padding:9px 14px;justify-content:space-between}
+.done .pri{font-size:16px}
+.done .lnk{font-size:15px}
+.tag.u{background:#217541}.tag.m{background:#875f00}.tag.a{background:#a04600}.tag.p{background:#ac3258}.tag.x{background:#635972}
+.sunrow div{padding:8px 2px;font-size:13px}
+.sunrow b{font-size:15px}
+#nav{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;bottom:0;z-index:5;background:var(--card);width:min(100%,640px);left:50%;transform:translateX(-50%);padding:5px 4px calc(5px + env(safe-area-inset-bottom));border-top:1px solid var(--line);box-shadow:0 -4px 20px #231d3308}
+#nav button{border:none;min-height:59px;font:600 12px/1.3 Inter,system-ui,sans-serif;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:5px;color:var(--soft);padding:5px 2px}
+#nav button[aria-current=page]{color:var(--ink);background:color-mix(in srgb,var(--dawn) 20%,transparent)}
+#nav svg{width:22px;height:22px}
+#pc{margin-top:12px}
+#calSeg button{padding:3px;overflow-wrap:anywhere;font-size:16px}
+#reminders h3{font-size:21px}
+#reminders label input{accent-color:var(--acc);flex:none}
+#reminders .row button{flex:auto}
+#reminders .row button.pri{width:100%}
+#nst{color:var(--ink)}
+.credit a{color:var(--ink)}
+#calQ,#scr,#cmp{overflow:auto;align-items:safe center}
+#scr .in,#calQ .in,#cmp .in{max-height:96dvh;overflow:auto}
+#scr .sopt{padding:7px 10px}
+#scr .sopt b{font-size:24px}
+#scr .sopt span{font-size:15px}
+#history .histTimes button{min-height:48px}
+#history .histTimes .tag{line-height:1.5}
+#history .dialogHead{position:sticky;top:-16px;background:var(--card);padding-block:5px;z-index:1}
+#historyList header small{font-size:14px}
+#pcEmpty,.deviceNote{font-size:15px;color:var(--soft);margin:12px 0}
+@media(max-width:360px){.sunrow{gap:4px}.sunrow b{font-size:14px}.date button{padding-inline:7px}.date input{font-size:15px}.hdr{gap:5px}.hdr select{font-size:14px}.pr{grid-template-columns:4.9em 1fr}.k{padding-left:16px}#current{font-size:20px}#overview:after{right:-8px}#overview:before{width:99px}.grid{grid-template-columns:6.8em repeat(14,minmax(0,1fr));gap:3px}.grid span{overflow-wrap:anywhere}}
